@@ -1,0 +1,101 @@
+2026-02-19 15:44:09 - bot.logging_config - INFO - Logging initialized. Log file: logs\app.log
+2026-02-19 15:44:09 - bot.logging_config - INFO - ============================================================
+2026-02-19 15:44:09 - bot.logging_config - INFO - Binance Futures Testnet Trading Bot
+2026-02-19 15:44:09 - bot.logging_config - INFO - ============================================================
+2026-02-19 15:44:09 - bot.validators - INFO - All inputs validated successfully: {'symbol': 'BTCUSDT', 'side': 'BUY', 'order_type': 'MARKET', 'quantity': 0.01, 'price': None}
+2026-02-19 15:44:09 - bot.logging_config - INFO - Dry-run completed successfully
+2026-02-19 16:19:56 - bot.logging_config - INFO - Logging initialized. Log file: logs\app.log
+2026-02-19 16:19:56 - bot.logging_config - INFO - ============================================================
+2026-02-19 16:19:56 - bot.logging_config - INFO - Binance Futures Testnet Trading Bot
+2026-02-19 16:19:56 - bot.logging_config - INFO - ============================================================
+2026-02-19 16:19:56 - bot.validators - INFO - All inputs validated successfully: {'symbol': 'BTCUSDT', 'side': 'BUY', 'order_type': 'MARKET', 'quantity': 0.001, 'price': None}
+2026-02-19 16:19:56 - bot.logging_config - INFO - ============================================================
+2026-02-19 16:19:56 - bot.logging_config - ERROR - Failed to initialize Binance client: BINANCE_API_KEY and BINANCE_SECRET_KEY must be set as environment variables. If you want to run without API keys, use --dry-run.
+2026-02-19 16:19:56 - bot.logging_config - INFO - Binance Futures Testnet Trading Bot
+2026-02-19 16:19:56 - bot.logging_config - INFO - ============================================================
+2026-02-19 16:19:56 - bot.validators - INFO - All inputs validated successfully: {'symbol': 'BTCUSDT', 'side': 'SELL', 'order_type': 'LIMIT', 'quantity': 0.001, 'price': 50000.0}
+2026-02-19 16:19:56 - bot.logging_config - ERROR - Failed to initialize Binance client: BINANCE_API_KEY and BINANCE_SECRET_KEY must be set as environment variables. If you want to run without API keys, use --dry-run.
+2026-02-19 16:31:53 - bot.logging_config - INFO - Logging initialized. Log file: logs\app.log
+2026-02-19 16:31:53 - bot.logging_config - INFO - ============================================================
+2026-02-19 16:31:53 - bot.logging_config - INFO - Binance Futures Testnet Trading Bot
+2026-02-19 16:31:53 - bot.logging_config - INFO - ============================================================
+2026-02-19 16:31:53 - bot.validators - INFO - All inputs validated successfully: {'symbol': 'BTCUSDT', 'side': 'BUY', 'order_type': 'MARKET', 'quantity': 0.001, 'price': None}
+2026-02-19 16:31:54 - bot.client - INFO - Binance Futures Testnet client initialized (auth enabled)
+2026-02-19 16:31:55 - bot.client - INFO - Successfully connected to Binance Futures Testnet
+2026-02-19 16:31:56 - bot.orders - INFO - Placing MARKET BUY order: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001}
+2026-02-19 16:31:56 - bot.orders - ERROR - Binance API error: 400 - Timestamp for this request was 1000ms ahead of the server's time.
+2026-02-19 16:31:56 - bot.logging_config - ERROR - Order Error: Binance API error: 400 - Timestamp for this request was 1000ms ahead of the server's time.
+2026-02-19 16:31:57 - bot.logging_config - INFO - Logging initialized. Log file: logs\app.log
+2026-02-19 16:31:57 - bot.logging_config - INFO - ============================================================
+2026-02-19 16:31:57 - bot.logging_config - INFO - Binance Futures Testnet Trading Bot
+2026-02-19 16:31:57 - bot.logging_config - INFO - ============================================================
+2026-02-19 16:31:57 - bot.validators - INFO - All inputs validated successfully: {'symbol': 'BTCUSDT', 'side': 'SELL', 'order_type': 'LIMIT', 'quantity': 0.001, 'price': 50000.0}
+2026-02-19 16:31:58 - bot.client - INFO - Binance Futures Testnet client initialized (auth enabled)
+2026-02-19 16:31:59 - bot.client - ERROR - API connection error: APIError(code=-1021): Timestamp for this request was 1000ms ahead of the server's time.
+2026-02-19 16:31:59 - bot.logging_config - ERROR - Failed to connect to Binance Futures Testnet
+2026-02-19 16:34:58 - bot.logging_config - INFO - Logging initialized. Log file: logs\app.log
+2026-02-19 16:34:58 - bot.logging_config - INFO - ============================================================
+2026-02-19 16:34:58 - bot.logging_config - INFO - Binance Futures Testnet Trading Bot
+2026-02-19 16:34:58 - bot.logging_config - INFO - ============================================================
+2026-02-19 16:34:58 - bot.validators - INFO - All inputs validated successfully: {'symbol': 'BTCUSDT', 'side': 'BUY', 'order_type': 'MARKET', 'quantity': 0.001, 'price': None}
+2026-02-19 16:35:00 - bot.client - INFO - Synchronized timestamp offset with Binance Futures server
+2026-02-19 16:35:00 - bot.client - INFO - Binance Futures Testnet client initialized (auth enabled)
+2026-02-19 16:35:00 - bot.client - INFO - Successfully connected to Binance Futures Testnet
+2026-02-19 16:35:01 - bot.orders - INFO - Placing MARKET BUY order: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001}
+2026-02-19 16:35:01 - bot.orders - ERROR - Binance API error: 400 - Order's notional must be no smaller than 100 (unless you choose reduce only).
+2026-02-19 16:35:01 - bot.logging_config - ERROR - Order Error: Binance API error: 400 - Order's notional must be no smaller than 100 (unless you choose reduce only).
+2026-02-19 16:35:10 - bot.logging_config - INFO - Logging initialized. Log file: logs\app.log
+2026-02-19 16:35:10 - bot.logging_config - INFO - ============================================================
+2026-02-19 16:35:10 - bot.logging_config - INFO - Binance Futures Testnet Trading Bot
+2026-02-19 16:35:10 - bot.logging_config - INFO - ============================================================
+2026-02-19 16:35:10 - bot.validators - INFO - All inputs validated successfully: {'symbol': 'BTCUSDT', 'side': 'SELL', 'order_type': 'LIMIT', 'quantity': 0.001, 'price': 50000.0}
+2026-02-19 16:35:12 - bot.client - INFO - Synchronized timestamp offset with Binance Futures server
+2026-02-19 16:35:12 - bot.client - INFO - Binance Futures Testnet client initialized (auth enabled)
+2026-02-19 16:35:12 - bot.client - INFO - Successfully connected to Binance Futures Testnet
+2026-02-19 16:35:13 - bot.orders - INFO - Placing LIMIT SELL order: {'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': 0.001, 'timeInForce': 'GTC', 'price': 50000.0}
+2026-02-19 16:35:13 - bot.orders - ERROR - Binance API error: 400 - Limit price can't be lower than 63483.66.
+2026-02-19 16:35:13 - bot.logging_config - ERROR - Order Error: Binance API error: 400 - Limit price can't be lower than 63483.66.
+2026-02-19 16:36:23 - bot.logging_config - INFO - Logging initialized. Log file: logs\app.log
+2026-02-19 16:36:23 - bot.logging_config - INFO - ============================================================
+2026-02-19 16:36:23 - bot.logging_config - INFO - Binance Futures Testnet Trading Bot
+2026-02-19 16:36:23 - bot.logging_config - INFO - ============================================================
+2026-02-19 16:36:23 - bot.validators - INFO - All inputs validated successfully: {'symbol': 'BTCUSDT', 'side': 'BUY', 'order_type': 'MARKET', 'quantity': 0.002, 'price': None}
+2026-02-19 16:36:25 - bot.client - INFO - Synchronized timestamp offset with Binance Futures server
+2026-02-19 16:36:25 - bot.client - INFO - Binance Futures Testnet client initialized (auth enabled)
+2026-02-19 16:36:25 - bot.client - INFO - Successfully connected to Binance Futures Testnet
+2026-02-19 16:36:26 - bot.orders - INFO - Placing MARKET BUY order: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.002}
+2026-02-19 16:36:26 - bot.orders - INFO - Order placed successfully: {'orderId': 12389012954, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'x-Cb7ytekJ215226c1ec85c83bd097f2', 'price': '0.00', 'avgPrice': '0.00', 'origQty': '0.002', 'executedQty': '0.000', 'cumQty': '0.000', 'cumQuote': '0.00000', 'timeInForce': 'GTC', 'type': 'MARKET', 'reduceOnly': False, 'closePosition': False, 'side': 'BUY', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'MARKET', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1771499184567}
+2026-02-19 16:36:26 - bot.logging_config - INFO - Order placement completed successfully
+2026-02-19 16:36:31 - bot.logging_config - INFO - Logging initialized. Log file: logs\app.log
+2026-02-19 16:36:31 - bot.logging_config - INFO - ============================================================
+2026-02-19 16:36:31 - bot.logging_config - INFO - Binance Futures Testnet Trading Bot
+2026-02-19 16:36:31 - bot.logging_config - INFO - ============================================================
+2026-02-19 16:36:31 - bot.validators - INFO - All inputs validated successfully: {'symbol': 'BTCUSDT', 'side': 'SELL', 'order_type': 'LIMIT', 'quantity': 0.002, 'price': 65000.0}
+2026-02-19 16:36:32 - bot.client - INFO - Synchronized timestamp offset with Binance Futures server
+2026-02-19 16:36:32 - bot.client - INFO - Binance Futures Testnet client initialized (auth enabled)
+2026-02-19 16:36:32 - bot.client - INFO - Successfully connected to Binance Futures Testnet
+2026-02-19 16:36:33 - bot.orders - INFO - Placing LIMIT SELL order: {'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': 0.002, 'timeInForce': 'GTC', 'price': 65000.0}
+2026-02-19 16:36:33 - bot.orders - INFO - Order placed successfully: {'orderId': 12389015764, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'x-Cb7ytekJ93a87cfa7c96a868459c8e', 'price': '65000.00', 'avgPrice': '0.00', 'origQty': '0.002', 'executedQty': '0.000', 'cumQty': '0.000', 'cumQuote': '0.00000', 'timeInForce': 'GTC', 'type': 'LIMIT', 'reduceOnly': False, 'closePosition': False, 'side': 'SELL', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'LIMIT', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1771499191477}
+2026-02-19 16:36:33 - bot.logging_config - INFO - Order placement completed successfully
+2026-02-19 16:52:25 - bot.logging_config - INFO - Logging initialized. Log file: logs\app.log
+2026-02-19 16:52:25 - bot.logging_config - INFO - ============================================================
+2026-02-19 16:52:25 - bot.logging_config - INFO - Binance Futures Testnet Trading Bot
+2026-02-19 16:52:25 - bot.logging_config - INFO - ============================================================
+2026-02-19 16:52:25 - bot.validators - INFO - All inputs validated successfully: {'symbol': 'BTCUSDT', 'side': 'BUY', 'order_type': 'MARKET', 'quantity': 0.002, 'price': None}
+2026-02-19 16:52:27 - bot.client - INFO - Synchronized timestamp offset with Binance Futures server
+2026-02-19 16:52:27 - bot.client - INFO - Binance Futures Testnet client initialized (auth enabled)
+2026-02-19 16:52:27 - bot.client - INFO - Successfully connected to Binance Futures Testnet
+2026-02-19 16:52:29 - bot.orders - INFO - Placing MARKET BUY order: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.002}
+2026-02-19 16:52:29 - bot.orders - INFO - Order placed successfully: {'orderId': 12389304464, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'x-Cb7ytekJ19e7d163c4bbdc9c12c608', 'price': '0.00', 'avgPrice': '0.00', 'origQty': '0.002', 'executedQty': '0.000', 'cumQty': '0.000', 'cumQuote': '0.00000', 'timeInForce': 'GTC', 'type': 'MARKET', 'reduceOnly': False, 'closePosition': False, 'side': 'BUY', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'MARKET', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1771500147427}
+2026-02-19 16:52:29 - bot.logging_config - INFO - Order placement completed successfully
+2026-02-19 16:52:33 - bot.logging_config - INFO - Logging initialized. Log file: logs\app.log
+2026-02-19 16:52:33 - bot.logging_config - INFO - ============================================================
+2026-02-19 16:52:33 - bot.logging_config - INFO - Binance Futures Testnet Trading Bot
+2026-02-19 16:52:33 - bot.logging_config - INFO - ============================================================
+2026-02-19 16:52:33 - bot.validators - INFO - All inputs validated successfully: {'symbol': 'BTCUSDT', 'side': 'SELL', 'order_type': 'LIMIT', 'quantity': 0.002, 'price': 65000.0}
+2026-02-19 16:52:35 - bot.client - INFO - Synchronized timestamp offset with Binance Futures server
+2026-02-19 16:52:35 - bot.client - INFO - Binance Futures Testnet client initialized (auth enabled)
+2026-02-19 16:52:35 - bot.client - INFO - Successfully connected to Binance Futures Testnet
+2026-02-19 16:52:35 - bot.orders - INFO - Placing LIMIT SELL order: {'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': 0.002, 'timeInForce': 'GTC', 'price': 65000.0}
+2026-02-19 16:52:35 - bot.orders - INFO - Order placed successfully: {'orderId': 12389306551, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'x-Cb7ytekJ705e015429b9a3e6a63dc8', 'price': '65000.00', 'avgPrice': '0.00', 'origQty': '0.002', 'executedQty': '0.000', 'cumQty': '0.000', 'cumQuote': '0.00000', 'timeInForce': 'GTC', 'type': 'LIMIT', 'reduceOnly': False, 'closePosition': False, 'side': 'SELL', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'LIMIT', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1771500153695}
+2026-02-19 16:52:35 - bot.logging_config - INFO - Order placement completed successfully
